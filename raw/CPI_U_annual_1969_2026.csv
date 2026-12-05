@@ -1,0 +1,557 @@
+series_id,area,item,year,index_value,months
+CUUR0000SA0,national,all items,1969,36.683,12
+CUUR0000SA0,national,all items,1970,38.825,12
+CUUR0000SA0,national,all items,1971,40.492,12
+CUUR0000SA0,national,all items,1972,41.817,12
+CUUR0000SA0,national,all items,1973,44.4,12
+CUUR0000SA0,national,all items,1974,49.308,12
+CUUR0000SA0,national,all items,1975,53.817,12
+CUUR0000SA0,national,all items,1976,56.908,12
+CUUR0000SA0,national,all items,1977,60.608,12
+CUUR0000SA0,national,all items,1978,65.233,12
+CUUR0000SA0,national,all items,1979,72.575,12
+CUUR0000SA0,national,all items,1980,82.408,12
+CUUR0000SA0,national,all items,1981,90.925,12
+CUUR0000SA0,national,all items,1982,96.5,12
+CUUR0000SA0,national,all items,1983,99.6,12
+CUUR0000SA0,national,all items,1984,103.883,12
+CUUR0000SA0,national,all items,1985,107.567,12
+CUUR0000SA0,national,all items,1986,109.608,12
+CUUR0000SA0,national,all items,1987,113.625,12
+CUUR0000SA0,national,all items,1988,118.258,12
+CUUR0000SA0,national,all items,1989,123.967,12
+CUUR0000SA0,national,all items,1990,130.658,12
+CUUR0000SA0,national,all items,1991,136.192,12
+CUUR0000SA0,national,all items,1992,140.317,12
+CUUR0000SA0,national,all items,1993,144.458,12
+CUUR0000SA0,national,all items,1994,148.225,12
+CUUR0000SA0,national,all items,1995,152.383,12
+CUUR0000SA0,national,all items,1996,156.85,12
+CUUR0000SA0,national,all items,1997,160.517,12
+CUUR0000SA0,national,all items,1998,163.008,12
+CUUR0000SA0,national,all items,1999,166.575,12
+CUUR0000SA0,national,all items,2000,172.2,12
+CUUR0000SA0,national,all items,2001,177.067,12
+CUUR0000SA0,national,all items,2002,179.875,12
+CUUR0000SA0,national,all items,2003,183.958,12
+CUUR0000SA0,national,all items,2004,188.883,12
+CUUR0000SA0,national,all items,2005,195.292,12
+CUUR0000SA0,national,all items,2006,201.592,12
+CUUR0000SA0,national,all items,2007,207.342,12
+CUUR0000SA0,national,all items,2008,215.302,12
+CUUR0000SA0,national,all items,2009,214.537,12
+CUUR0000SA0,national,all items,2010,218.056,12
+CUUR0000SA0,national,all items,2011,224.939,12
+CUUR0000SA0,national,all items,2012,229.594,12
+CUUR0000SA0,national,all items,2013,232.957,12
+CUUR0000SA0,national,all items,2014,236.736,12
+CUUR0000SA0,national,all items,2015,237.017,12
+CUUR0000SA0,national,all items,2016,240.007,12
+CUUR0000SA0,national,all items,2017,245.12,12
+CUUR0000SA0,national,all items,2018,251.107,12
+CUUR0000SA0,national,all items,2019,255.657,12
+CUUR0000SA0,national,all items,2020,258.811,12
+CUUR0000SA0,national,all items,2021,270.97,12
+CUUR0000SA0,national,all items,2022,292.655,12
+CUUR0000SA0,national,all items,2023,304.702,12
+CUUR0000SA0,national,all items,2024,313.689,12
+CUUR0000SA0,national,all items,2025,321.943,11
+CUUR0000SA0,national,all items,2026,331.18,7
+CUUR0000SA0E,national,energy,1969,24.817,12
+CUUR0000SA0E,national,energy,1970,25.5,12
+CUUR0000SA0E,national,energy,1971,26.508,12
+CUUR0000SA0E,national,energy,1972,27.242,12
+CUUR0000SA0E,national,energy,1973,29.45,12
+CUUR0000SA0E,national,energy,1974,38.05,12
+CUUR0000SA0E,national,energy,1975,42.092,12
+CUUR0000SA0E,national,energy,1976,45.108,12
+CUUR0000SA0E,national,energy,1977,49.392,12
+CUUR0000SA0E,national,energy,1978,52.533,12
+CUUR0000SA0E,national,energy,1979,65.742,12
+CUUR0000SA0E,national,energy,1980,86.033,12
+CUUR0000SA0E,national,energy,1981,97.717,12
+CUUR0000SA0E,national,energy,1982,99.15,12
+CUUR0000SA0E,national,energy,1983,99.925,12
+CUUR0000SA0E,national,energy,1984,100.925,12
+CUUR0000SA0E,national,energy,1985,101.633,12
+CUUR0000SA0E,national,energy,1986,88.233,12
+CUUR0000SA0E,national,energy,1987,88.583,12
+CUUR0000SA0E,national,energy,1988,89.25,12
+CUUR0000SA0E,national,energy,1989,94.317,12
+CUUR0000SA0E,national,energy,1990,102.092,12
+CUUR0000SA0E,national,energy,1991,102.45,12
+CUUR0000SA0E,national,energy,1992,103.0,12
+CUUR0000SA0E,national,energy,1993,104.15,12
+CUUR0000SA0E,national,energy,1994,104.625,12
+CUUR0000SA0E,national,energy,1995,105.242,12
+CUUR0000SA0E,national,energy,1996,110.133,12
+CUUR0000SA0E,national,energy,1997,111.517,12
+CUUR0000SA0E,national,energy,1998,102.875,12
+CUUR0000SA0E,national,energy,1999,106.617,12
+CUUR0000SA0E,national,energy,2000,124.608,12
+CUUR0000SA0E,national,energy,2001,129.292,12
+CUUR0000SA0E,national,energy,2002,121.675,12
+CUUR0000SA0E,national,energy,2003,136.492,12
+CUUR0000SA0E,national,energy,2004,151.392,12
+CUUR0000SA0E,national,energy,2005,177.05,12
+CUUR0000SA0E,national,energy,2006,196.858,12
+CUUR0000SA0E,national,energy,2007,207.723,12
+CUUR0000SA0E,national,energy,2008,236.666,12
+CUUR0000SA0E,national,energy,2009,193.126,12
+CUUR0000SA0E,national,energy,2010,211.449,12
+CUUR0000SA0E,national,energy,2011,243.909,12
+CUUR0000SA0E,national,energy,2012,246.08,12
+CUUR0000SA0E,national,energy,2013,244.409,12
+CUUR0000SA0E,national,energy,2014,243.583,12
+CUUR0000SA0E,national,energy,2015,202.895,12
+CUUR0000SA0E,national,energy,2016,189.535,12
+CUUR0000SA0E,national,energy,2017,204.54,12
+CUUR0000SA0E,national,energy,2018,219.941,12
+CUUR0000SA0E,national,energy,2019,215.294,12
+CUUR0000SA0E,national,energy,2020,196.949,12
+CUUR0000SA0E,national,energy,2021,238.325,12
+CUUR0000SA0E,national,energy,2022,298.266,12
+CUUR0000SA0E,national,energy,2023,283.286,12
+CUUR0000SA0E,national,energy,2024,279.544,12
+CUUR0000SA0E,national,energy,2025,279.353,11
+CUUR0000SA0E,national,energy,2026,312.882,7
+CUUR0000SAF1,national,food at home,1969,37.108,12
+CUUR0000SAF1,national,food at home,1970,39.2,12
+CUUR0000SAF1,national,food at home,1971,40.35,12
+CUUR0000SAF1,national,food at home,1972,42.092,12
+CUUR0000SAF1,national,food at home,1973,48.175,12
+CUUR0000SAF1,national,food at home,1974,55.117,12
+CUUR0000SAF1,national,food at home,1975,59.792,12
+CUUR0000SAF1,national,food at home,1976,61.633,12
+CUUR0000SAF1,national,food at home,1977,65.517,12
+CUUR0000SAF1,national,food at home,1978,72.058,12
+CUUR0000SAF1,national,food at home,1979,79.917,12
+CUUR0000SAF1,national,food at home,1980,86.775,12
+CUUR0000SAF1,national,food at home,1981,93.558,12
+CUUR0000SAF1,national,food at home,1982,97.35,12
+CUUR0000SAF1,national,food at home,1983,99.408,12
+CUUR0000SAF1,national,food at home,1984,103.233,12
+CUUR0000SAF1,national,food at home,1985,105.567,12
+CUUR0000SAF1,national,food at home,1986,108.942,12
+CUUR0000SAF1,national,food at home,1987,113.483,12
+CUUR0000SAF1,national,food at home,1988,118.175,12
+CUUR0000SAF1,national,food at home,1989,125.075,12
+CUUR0000SAF1,national,food at home,1990,132.367,12
+CUUR0000SAF1,national,food at home,1991,136.25,12
+CUUR0000SAF1,national,food at home,1992,137.892,12
+CUUR0000SAF1,national,food at home,1993,140.858,12
+CUUR0000SAF1,national,food at home,1994,144.275,12
+CUUR0000SAF1,national,food at home,1995,148.417,12
+CUUR0000SAF1,national,food at home,1996,153.283,12
+CUUR0000SAF1,national,food at home,1997,157.275,12
+CUUR0000SAF1,national,food at home,1998,160.683,12
+CUUR0000SAF1,national,food at home,1999,164.1,12
+CUUR0000SAF1,national,food at home,2000,167.817,12
+CUUR0000SAF1,national,food at home,2001,173.083,12
+CUUR0000SAF1,national,food at home,2002,176.217,12
+CUUR0000SAF1,national,food at home,2003,179.975,12
+CUUR0000SAF1,national,food at home,2004,186.175,12
+CUUR0000SAF1,national,food at home,2005,190.725,12
+CUUR0000SAF1,national,food at home,2006,195.175,12
+CUUR0000SAF1,national,food at home,2007,202.916,12
+CUUR0000SAF1,national,food at home,2008,214.106,12
+CUUR0000SAF1,national,food at home,2009,217.955,12
+CUUR0000SAF1,national,food at home,2010,219.625,12
+CUUR0000SAF1,national,food at home,2011,227.842,12
+CUUR0000SAF1,national,food at home,2012,233.777,12
+CUUR0000SAF1,national,food at home,2013,237.037,12
+CUUR0000SAF1,national,food at home,2014,242.724,12
+CUUR0000SAF1,national,food at home,2015,247.235,12
+CUUR0000SAF1,national,food at home,2016,247.931,12
+CUUR0000SAF1,national,food at home,2017,250.065,12
+CUUR0000SAF1,national,food at home,2018,253.558,12
+CUUR0000SAF1,national,food at home,2019,258.316,12
+CUUR0000SAF1,national,food at home,2020,267.219,12
+CUUR0000SAF1,national,food at home,2021,277.756,12
+CUUR0000SAF1,national,food at home,2022,305.388,12
+CUUR0000SAF1,national,food at home,2023,322.965,12
+CUUR0000SAF1,national,food at home,2024,330.263,12
+CUUR0000SAF1,national,food at home,2025,339.512,11
+CUUR0000SAF1,national,food at home,2026,347.993,7
+CUUR0000SAM,national,medical care,1969,31.925,12
+CUUR0000SAM,national,medical care,1970,33.95,12
+CUUR0000SAM,national,medical care,1971,36.15,12
+CUUR0000SAM,national,medical care,1972,37.317,12
+CUUR0000SAM,national,medical care,1973,38.758,12
+CUUR0000SAM,national,medical care,1974,42.367,12
+CUUR0000SAM,national,medical care,1975,47.475,12
+CUUR0000SAM,national,medical care,1976,51.992,12
+CUUR0000SAM,national,medical care,1977,56.958,12
+CUUR0000SAM,national,medical care,1978,61.767,12
+CUUR0000SAM,national,medical care,1979,67.483,12
+CUUR0000SAM,national,medical care,1980,74.875,12
+CUUR0000SAM,national,medical care,1981,82.925,12
+CUUR0000SAM,national,medical care,1982,92.55,12
+CUUR0000SAM,national,medical care,1983,100.592,12
+CUUR0000SAM,national,medical care,1984,106.858,12
+CUUR0000SAM,national,medical care,1985,113.517,12
+CUUR0000SAM,national,medical care,1986,122.042,12
+CUUR0000SAM,national,medical care,1987,130.142,12
+CUUR0000SAM,national,medical care,1988,138.642,12
+CUUR0000SAM,national,medical care,1989,149.25,12
+CUUR0000SAM,national,medical care,1990,162.8,12
+CUUR0000SAM,national,medical care,1991,177.017,12
+CUUR0000SAM,national,medical care,1992,190.067,12
+CUUR0000SAM,national,medical care,1993,201.408,12
+CUUR0000SAM,national,medical care,1994,211.017,12
+CUUR0000SAM,national,medical care,1995,220.467,12
+CUUR0000SAM,national,medical care,1996,228.225,12
+CUUR0000SAM,national,medical care,1997,234.583,12
+CUUR0000SAM,national,medical care,1998,242.133,12
+CUUR0000SAM,national,medical care,1999,250.583,12
+CUUR0000SAM,national,medical care,2000,260.75,12
+CUUR0000SAM,national,medical care,2001,272.758,12
+CUUR0000SAM,national,medical care,2002,285.6,12
+CUUR0000SAM,national,medical care,2003,297.075,12
+CUUR0000SAM,national,medical care,2004,310.133,12
+CUUR0000SAM,national,medical care,2005,323.225,12
+CUUR0000SAM,national,medical care,2006,336.183,12
+CUUR0000SAM,national,medical care,2007,351.054,12
+CUUR0000SAM,national,medical care,2008,364.065,12
+CUUR0000SAM,national,medical care,2009,375.613,12
+CUUR0000SAM,national,medical care,2010,388.436,12
+CUUR0000SAM,national,medical care,2011,400.258,12
+CUUR0000SAM,national,medical care,2012,414.924,12
+CUUR0000SAM,national,medical care,2013,425.134,12
+CUUR0000SAM,national,medical care,2014,435.292,12
+CUUR0000SAM,national,medical care,2015,446.752,12
+CUUR0000SAM,national,medical care,2016,463.675,12
+CUUR0000SAM,national,medical care,2017,475.322,12
+CUUR0000SAM,national,medical care,2018,484.707,12
+CUUR0000SAM,national,medical care,2019,498.413,12
+CUUR0000SAM,national,medical care,2020,518.876,12
+CUUR0000SAM,national,medical care,2021,525.276,12
+CUUR0000SAM,national,medical care,2022,546.554,12
+CUUR0000SAM,national,medical care,2023,549.084,12
+CUUR0000SAM,national,medical care,2024,563.841,12
+CUUR0000SAM,national,medical care,2025,580.102,11
+CUUR0000SAM,national,medical care,2026,592.354,7
+CUUR0000SAH1,national,shelter,1969,32.575,12
+CUUR0000SAH1,national,shelter,1970,35.542,12
+CUUR0000SAH1,national,shelter,1971,37.025,12
+CUUR0000SAH1,national,shelter,1972,38.675,12
+CUUR0000SAH1,national,shelter,1973,40.475,12
+CUUR0000SAH1,national,shelter,1974,44.408,12
+CUUR0000SAH1,national,shelter,1975,48.792,12
+CUUR0000SAH1,national,shelter,1976,51.475,12
+CUUR0000SAH1,national,shelter,1977,54.95,12
+CUUR0000SAH1,national,shelter,1978,60.492,12
+CUUR0000SAH1,national,shelter,1979,68.9,12
+CUUR0000SAH1,national,shelter,1980,80.992,12
+CUUR0000SAH1,national,shelter,1981,90.483,12
+CUUR0000SAH1,national,shelter,1982,96.892,12
+CUUR0000SAH1,national,shelter,1983,99.133,12
+CUUR0000SAH1,national,shelter,1984,103.992,12
+CUUR0000SAH1,national,shelter,1985,109.817,12
+CUUR0000SAH1,national,shelter,1986,115.825,12
+CUUR0000SAH1,national,shelter,1987,121.242,12
+CUUR0000SAH1,national,shelter,1988,127.083,12
+CUUR0000SAH1,national,shelter,1989,132.833,12
+CUUR0000SAH1,national,shelter,1990,139.983,12
+CUUR0000SAH1,national,shelter,1991,146.275,12
+CUUR0000SAH1,national,shelter,1992,151.192,12
+CUUR0000SAH1,national,shelter,1993,155.733,12
+CUUR0000SAH1,national,shelter,1994,160.525,12
+CUUR0000SAH1,national,shelter,1995,165.683,12
+CUUR0000SAH1,national,shelter,1996,171.033,12
+CUUR0000SAH1,national,shelter,1997,176.275,12
+CUUR0000SAH1,national,shelter,1998,182.108,12
+CUUR0000SAH1,national,shelter,1999,187.258,12
+CUUR0000SAH1,national,shelter,2000,193.35,12
+CUUR0000SAH1,national,shelter,2001,200.558,12
+CUUR0000SAH1,national,shelter,2002,208.092,12
+CUUR0000SAH1,national,shelter,2003,213.117,12
+CUUR0000SAH1,national,shelter,2004,218.842,12
+CUUR0000SAH1,national,shelter,2005,224.425,12
+CUUR0000SAH1,national,shelter,2006,232.133,12
+CUUR0000SAH1,national,shelter,2007,240.611,12
+CUUR0000SAH1,national,shelter,2008,246.666,12
+CUUR0000SAH1,national,shelter,2009,249.354,12
+CUUR0000SAH1,national,shelter,2010,248.396,12
+CUUR0000SAH1,national,shelter,2011,251.646,12
+CUUR0000SAH1,national,shelter,2012,257.084,12
+CUUR0000SAH1,national,shelter,2013,263.056,12
+CUUR0000SAH1,national,shelter,2014,270.513,12
+CUUR0000SAH1,national,shelter,2015,278.803,12
+CUUR0000SAH1,national,shelter,2016,288.23,12
+CUUR0000SAH1,national,shelter,2017,297.803,12
+CUUR0000SAH1,national,shelter,2018,307.663,12
+CUUR0000SAH1,national,shelter,2019,318.053,12
+CUUR0000SAH1,national,shelter,2020,325.886,12
+CUUR0000SAH1,national,shelter,2021,334.575,12
+CUUR0000SAH1,national,shelter,2022,354.235,12
+CUUR0000SAH1,national,shelter,2023,380.643,12
+CUUR0000SAH1,national,shelter,2024,400.561,12
+CUUR0000SAH1,national,shelter,2025,415.164,11
+CUUR0000SAH1,national,shelter,2026,426.147,7
+CUUR0100SA0,northeast,all items,1969,37.725,4
+CUUR0100SA0,northeast,all items,1970,40.225,4
+CUUR0100SA0,northeast,all items,1971,42.275,4
+CUUR0100SA0,northeast,all items,1972,43.875,4
+CUUR0100SA0,northeast,all items,1973,46.85,4
+CUUR0100SA0,northeast,all items,1974,52.125,4
+CUUR0100SA0,northeast,all items,1975,56.1,4
+CUUR0100SA0,northeast,all items,1976,59.175,4
+CUUR0100SA0,northeast,all items,1977,62.525,4
+CUUR0100SA0,northeast,all items,1978,66.433,6
+CUUR0100SA0,northeast,all items,1979,73.217,6
+CUUR0100SA0,northeast,all items,1980,82.6,6
+CUUR0100SA0,northeast,all items,1981,91.317,6
+CUUR0100SA0,northeast,all items,1982,95.933,6
+CUUR0100SA0,northeast,all items,1983,99.95,6
+CUUR0100SA0,northeast,all items,1984,104.617,6
+CUUR0100SA0,northeast,all items,1985,108.6,6
+CUUR0100SA0,northeast,all items,1986,111.217,6
+CUUR0100SA0,northeast,all items,1987,116.033,12
+CUUR0100SA0,northeast,all items,1988,121.783,12
+CUUR0100SA0,northeast,all items,1989,128.6,12
+CUUR0100SA0,northeast,all items,1990,136.25,12
+CUUR0100SA0,northeast,all items,1991,142.533,12
+CUUR0100SA0,northeast,all items,1992,147.25,12
+CUUR0100SA0,northeast,all items,1993,151.408,12
+CUUR0100SA0,northeast,all items,1994,155.125,12
+CUUR0100SA0,northeast,all items,1995,159.05,12
+CUUR0100SA0,northeast,all items,1996,163.633,12
+CUUR0100SA0,northeast,all items,1997,167.558,12
+CUUR0100SA0,northeast,all items,1998,170.033,12
+CUUR0100SA0,northeast,all items,1999,173.533,12
+CUUR0100SA0,northeast,all items,2000,179.383,12
+CUUR0100SA0,northeast,all items,2001,184.35,12
+CUUR0100SA0,northeast,all items,2002,188.167,12
+CUUR0100SA0,northeast,all items,2003,193.458,12
+CUUR0100SA0,northeast,all items,2004,200.158,12
+CUUR0100SA0,northeast,all items,2005,207.45,12
+CUUR0100SA0,northeast,all items,2006,214.967,12
+CUUR0100SA0,northeast,all items,2007,220.512,12
+CUUR0100SA0,northeast,all items,2008,229.306,12
+CUUR0100SA0,northeast,all items,2009,229.343,12
+CUUR0100SA0,northeast,all items,2010,233.868,12
+CUUR0100SA0,northeast,all items,2011,240.997,12
+CUUR0100SA0,northeast,all items,2012,245.698,12
+CUUR0100SA0,northeast,all items,2013,249.038,12
+CUUR0100SA0,northeast,all items,2014,252.463,12
+CUUR0100SA0,northeast,all items,2015,252.185,12
+CUUR0100SA0,northeast,all items,2016,254.85,12
+CUUR0100SA0,northeast,all items,2017,259.538,12
+CUUR0100SA0,northeast,all items,2018,265.139,12
+CUUR0100SA0,northeast,all items,2019,269.392,12
+CUUR0100SA0,northeast,all items,2020,272.908,12
+CUUR0100SA0,northeast,all items,2021,283.557,12
+CUUR0100SA0,northeast,all items,2022,303.32,12
+CUUR0100SA0,northeast,all items,2023,313.786,12
+CUUR0100SA0,northeast,all items,2024,324.397,12
+CUUR0100SA0,northeast,all items,2025,334.618,11
+CUUR0100SA0,northeast,all items,2026,345.869,7
+CUUR0100SA0E,northeast,energy,1977,50.7,1
+CUUR0100SA0E,northeast,energy,1978,52.433,12
+CUUR0100SA0E,northeast,energy,1979,66.575,12
+CUUR0100SA0E,northeast,energy,1980,87.267,12
+CUUR0100SA0E,northeast,energy,1981,100.675,12
+CUUR0100SA0E,northeast,energy,1982,100.317,12
+CUUR0100SA0E,northeast,energy,1983,99.417,12
+CUUR0100SA0E,northeast,energy,1984,100.267,12
+CUUR0100SA0E,northeast,energy,1985,100.183,12
+CUUR0100SA0E,northeast,energy,1986,86.75,12
+CUUR0100SA0E,northeast,energy,1987,85.65,12
+CUUR0100SA0E,northeast,energy,1988,85.75,12
+CUUR0100SA0E,northeast,energy,1989,91.358,12
+CUUR0100SA0E,northeast,energy,1990,100.767,12
+CUUR0100SA0E,northeast,energy,1991,102.025,12
+CUUR0100SA0E,northeast,energy,1992,102.075,12
+CUUR0100SA0E,northeast,energy,1993,102.692,12
+CUUR0100SA0E,northeast,energy,1994,104.175,12
+CUUR0100SA0E,northeast,energy,1995,105.125,12
+CUUR0100SA0E,northeast,energy,1996,109.825,12
+CUUR0100SA0E,northeast,energy,1997,111.8,12
+CUUR0100SA0E,northeast,energy,1998,103.558,12
+CUUR0100SA0E,northeast,energy,1999,105.533,12
+CUUR0100SA0E,northeast,energy,2000,123.808,12
+CUUR0100SA0E,northeast,energy,2001,127.583,12
+CUUR0100SA0E,northeast,energy,2002,118.8,12
+CUUR0100SA0E,northeast,energy,2003,135.258,12
+CUUR0100SA0E,northeast,energy,2004,150.258,12
+CUUR0100SA0E,northeast,energy,2005,176.992,12
+CUUR0100SA0E,northeast,energy,2006,198.533,12
+CUUR0100SA0E,northeast,energy,2007,209.072,12
+CUUR0100SA0E,northeast,energy,2008,241.328,12
+CUUR0100SA0E,northeast,energy,2009,196.463,12
+CUUR0100SA0E,northeast,energy,2010,212.872,12
+CUUR0100SA0E,northeast,energy,2011,243.66,12
+CUUR0100SA0E,northeast,energy,2012,243.58,12
+CUUR0100SA0E,northeast,energy,2013,241.65,12
+CUUR0100SA0E,northeast,energy,2014,240.725,12
+CUUR0100SA0E,northeast,energy,2015,197.109,12
+CUUR0100SA0E,northeast,energy,2016,183.529,12
+CUUR0100SA0E,northeast,energy,2017,200.944,12
+CUUR0100SA0E,northeast,energy,2018,218.598,12
+CUUR0100SA0E,northeast,energy,2019,211.672,12
+CUUR0100SA0E,northeast,energy,2020,194.545,12
+CUUR0100SA0E,northeast,energy,2021,231.392,12
+CUUR0100SA0E,northeast,energy,2022,297.949,12
+CUUR0100SA0E,northeast,energy,2023,279.909,12
+CUUR0100SA0E,northeast,energy,2024,276.747,12
+CUUR0100SA0E,northeast,energy,2025,284.606,11
+CUUR0100SA0E,northeast,energy,2026,324.156,7
+CUUR0100SAF1,northeast,food at home,1969,37.55,4
+CUUR0100SAF1,northeast,food at home,1970,39.725,4
+CUUR0100SAF1,northeast,food at home,1971,41.4,4
+CUUR0100SAF1,northeast,food at home,1972,43.075,4
+CUUR0100SAF1,northeast,food at home,1973,49.45,4
+CUUR0100SAF1,northeast,food at home,1974,56.375,4
+CUUR0100SAF1,northeast,food at home,1975,60.7,4
+CUUR0100SAF1,northeast,food at home,1976,62.45,4
+CUUR0100SAF1,northeast,food at home,1977,66.275,4
+CUUR0100SAF1,northeast,food at home,1978,72.383,6
+CUUR0100SAF1,northeast,food at home,1979,79.617,6
+CUUR0100SAF1,northeast,food at home,1980,86.783,6
+CUUR0100SAF1,northeast,food at home,1981,93.55,6
+CUUR0100SAF1,northeast,food at home,1982,97.483,6
+CUUR0100SAF1,northeast,food at home,1983,99.5,6
+CUUR0100SAF1,northeast,food at home,1984,103.417,6
+CUUR0100SAF1,northeast,food at home,1985,106.317,6
+CUUR0100SAF1,northeast,food at home,1986,110.3,6
+CUUR0100SAF1,northeast,food at home,1987,115.817,12
+CUUR0100SAF1,northeast,food at home,1988,121.1,12
+CUUR0100SAF1,northeast,food at home,1989,128.717,12
+CUUR0100SAF1,northeast,food at home,1990,135.917,12
+CUUR0100SAF1,northeast,food at home,1991,139.8,12
+CUUR0100SAF1,northeast,food at home,1992,141.892,12
+CUUR0100SAF1,northeast,food at home,1993,145.133,12
+CUUR0100SAF1,northeast,food at home,1994,148.392,12
+CUUR0100SAF1,northeast,food at home,1995,152.6,12
+CUUR0100SAF1,northeast,food at home,1996,156.708,12
+CUUR0100SAF1,northeast,food at home,1997,159.858,12
+CUUR0100SAF1,northeast,food at home,1998,162.75,12
+CUUR0100SAF1,northeast,food at home,1999,166.692,12
+CUUR0100SAF1,northeast,food at home,2000,169.692,12
+CUUR0100SAF1,northeast,food at home,2001,174.942,12
+CUUR0100SAF1,northeast,food at home,2002,177.9,12
+CUUR0100SAF1,northeast,food at home,2003,181.758,12
+CUUR0100SAF1,northeast,food at home,2004,188.417,12
+CUUR0100SAF1,northeast,food at home,2005,193.6,12
+CUUR0100SAF1,northeast,food at home,2006,199.092,12
+CUUR0100SAF1,northeast,food at home,2007,207.188,12
+CUUR0100SAF1,northeast,food at home,2008,218.443,12
+CUUR0100SAF1,northeast,food at home,2009,222.949,12
+CUUR0100SAF1,northeast,food at home,2010,225.692,12
+CUUR0100SAF1,northeast,food at home,2011,233.603,12
+CUUR0100SAF1,northeast,food at home,2012,239.917,12
+CUUR0100SAF1,northeast,food at home,2013,242.753,12
+CUUR0100SAF1,northeast,food at home,2014,247.394,12
+CUUR0100SAF1,northeast,food at home,2015,251.768,12
+CUUR0100SAF1,northeast,food at home,2016,252.495,12
+CUUR0100SAF1,northeast,food at home,2017,255.179,12
+CUUR0100SAF1,northeast,food at home,2018,259.98,12
+CUUR0100SAF1,northeast,food at home,2019,264.406,12
+CUUR0100SAF1,northeast,food at home,2020,273.739,12
+CUUR0100SAF1,northeast,food at home,2021,282.975,12
+CUUR0100SAF1,northeast,food at home,2022,308.305,12
+CUUR0100SAF1,northeast,food at home,2023,325.202,12
+CUUR0100SAF1,northeast,food at home,2024,332.031,12
+CUUR0100SAF1,northeast,food at home,2025,340.927,11
+CUUR0100SAF1,northeast,food at home,2026,351.092,7
+CUUR0100SAM,northeast,medical care,1977,61.1,1
+CUUR0100SAM,northeast,medical care,1978,63.717,6
+CUUR0100SAM,northeast,medical care,1979,69.433,6
+CUUR0100SAM,northeast,medical care,1980,75.983,6
+CUUR0100SAM,northeast,medical care,1981,83.7,6
+CUUR0100SAM,northeast,medical care,1982,92.1,6
+CUUR0100SAM,northeast,medical care,1983,100.517,6
+CUUR0100SAM,northeast,medical care,1984,108.417,6
+CUUR0100SAM,northeast,medical care,1985,116.367,6
+CUUR0100SAM,northeast,medical care,1986,125.767,6
+CUUR0100SAM,northeast,medical care,1987,133.883,12
+CUUR0100SAM,northeast,medical care,1988,142.658,12
+CUUR0100SAM,northeast,medical care,1989,154.283,12
+CUUR0100SAM,northeast,medical care,1990,169.342,12
+CUUR0100SAM,northeast,medical care,1991,183.975,12
+CUUR0100SAM,northeast,medical care,1992,197.983,12
+CUUR0100SAM,northeast,medical care,1993,209.275,12
+CUUR0100SAM,northeast,medical care,1994,219.35,12
+CUUR0100SAM,northeast,medical care,1995,228.542,12
+CUUR0100SAM,northeast,medical care,1996,237.458,12
+CUUR0100SAM,northeast,medical care,1997,244.692,12
+CUUR0100SAM,northeast,medical care,1998,253.8,12
+CUUR0100SAM,northeast,medical care,1999,264.158,12
+CUUR0100SAM,northeast,medical care,2000,275.417,12
+CUUR0100SAM,northeast,medical care,2001,289.375,12
+CUUR0100SAM,northeast,medical care,2002,304.392,12
+CUUR0100SAM,northeast,medical care,2003,315.8,12
+CUUR0100SAM,northeast,medical care,2004,329.875,12
+CUUR0100SAM,northeast,medical care,2005,342.433,12
+CUUR0100SAM,northeast,medical care,2006,357.192,12
+CUUR0100SAM,northeast,medical care,2007,374.231,12
+CUUR0100SAM,northeast,medical care,2008,387.07,12
+CUUR0100SAM,northeast,medical care,2009,396.71,12
+CUUR0100SAM,northeast,medical care,2010,408.798,12
+CUUR0100SAM,northeast,medical care,2011,422.364,12
+CUUR0100SAM,northeast,medical care,2012,437.55,12
+CUUR0100SAM,northeast,medical care,2013,447.07,12
+CUUR0100SAM,northeast,medical care,2014,455.004,12
+CUUR0100SAM,northeast,medical care,2015,468.181,12
+CUUR0100SAM,northeast,medical care,2016,484.333,12
+CUUR0100SAM,northeast,medical care,2017,494.704,12
+CUUR0100SAM,northeast,medical care,2018,505.638,12
+CUUR0100SAM,northeast,medical care,2019,525.463,12
+CUUR0100SAM,northeast,medical care,2020,548.054,12
+CUUR0100SAM,northeast,medical care,2021,549.788,12
+CUUR0100SAM,northeast,medical care,2022,572.181,12
+CUUR0100SAM,northeast,medical care,2023,559.988,12
+CUUR0100SAM,northeast,medical care,2024,572.166,12
+CUUR0100SAM,northeast,medical care,2025,584.854,11
+CUUR0100SAM,northeast,medical care,2026,594.156,7
+CUUR0100SAH1,northeast,shelter,1977,59.7,1
+CUUR0100SAH1,northeast,shelter,1978,62.733,6
+CUUR0100SAH1,northeast,shelter,1979,69.117,6
+CUUR0100SAH1,northeast,shelter,1980,80.017,6
+CUUR0100SAH1,northeast,shelter,1981,89.7,6
+CUUR0100SAH1,northeast,shelter,1982,94.4,6
+CUUR0100SAH1,northeast,shelter,1983,100.2,6
+CUUR0100SAH1,northeast,shelter,1984,106.067,6
+CUUR0100SAH1,northeast,shelter,1985,113.333,6
+CUUR0100SAH1,northeast,shelter,1986,121.617,6
+CUUR0100SAH1,northeast,shelter,1987,129.25,12
+CUUR0100SAH1,northeast,shelter,1988,139.408,12
+CUUR0100SAH1,northeast,shelter,1989,148.217,12
+CUUR0100SAH1,northeast,shelter,1990,157.233,12
+CUUR0100SAH1,northeast,shelter,1991,165.333,12
+CUUR0100SAH1,northeast,shelter,1992,171.4,12
+CUUR0100SAH1,northeast,shelter,1993,175.933,12
+CUUR0100SAH1,northeast,shelter,1994,180.992,12
+CUUR0100SAH1,northeast,shelter,1995,185.767,12
+CUUR0100SAH1,northeast,shelter,1996,190.633,12
+CUUR0100SAH1,northeast,shelter,1997,196.533,12
+CUUR0100SAH1,northeast,shelter,1998,202.525,12
+CUUR0100SAH1,northeast,shelter,1999,207.658,12
+CUUR0100SAH1,northeast,shelter,2000,214.317,12
+CUUR0100SAH1,northeast,shelter,2001,222.45,12
+CUUR0100SAH1,northeast,shelter,2002,233.825,12
+CUUR0100SAH1,northeast,shelter,2003,241.458,12
+CUUR0100SAH1,northeast,shelter,2004,251.492,12
+CUUR0100SAH1,northeast,shelter,2005,259.075,12
+CUUR0100SAH1,northeast,shelter,2006,270.133,12
+CUUR0100SAH1,northeast,shelter,2007,279.199,12
+CUUR0100SAH1,northeast,shelter,2008,285.576,12
+CUUR0100SAH1,northeast,shelter,2009,290.45,12
+CUUR0100SAH1,northeast,shelter,2010,292.027,12
+CUUR0100SAH1,northeast,shelter,2011,296.296,12
+CUUR0100SAH1,northeast,shelter,2012,302.615,12
+CUUR0100SAH1,northeast,shelter,2013,309.118,12
+CUUR0100SAH1,northeast,shelter,2014,317.245,12
+CUUR0100SAH1,northeast,shelter,2015,324.877,12
+CUUR0100SAH1,northeast,shelter,2016,333.896,12
+CUUR0100SAH1,northeast,shelter,2017,341.302,12
+CUUR0100SAH1,northeast,shelter,2018,350.021,12
+CUUR0100SAH1,northeast,shelter,2019,358.529,12
+CUUR0100SAH1,northeast,shelter,2020,366.379,12
+CUUR0100SAH1,northeast,shelter,2021,373.245,12
+CUUR0100SAH1,northeast,shelter,2022,386.696,12
+CUUR0100SAH1,northeast,shelter,2023,411.101,12
+CUUR0100SAH1,northeast,shelter,2024,435.7,12
+CUUR0100SAH1,northeast,shelter,2025,454.944,11
+CUUR0100SAH1,northeast,shelter,2026,469.568,7

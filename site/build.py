@@ -35,19 +35,32 @@ def county_table():
     counties = json.load(open(os.path.join(ROOT, "data", "counties.json")))["features"]
     munis = json.load(open(os.path.join(ROOT, "data", "municipalities.json")))["features"]
     q = json.load(open(os.path.join(ROOT, "data", "qcew_county.json")))
+    prof = json.load(open(os.path.join(ROOT, "data", "county_profile.json")))
+    m, P = prof["meta"], {p["county"]: p for p in prof["counties"]}
     last = max(r["year"] for r in q)
     get = lambda c, y: next(r for r in q if r["county"] == c and r["year"] == y)
-    rows = []
+    people, work = [], []
     for f in sorted(counties, key=lambda f: f["properties"]["county"]):
         c = f["properties"]["county"]
-        now, a, b = get(c, last), get(c, 1990), get(c, 2019)
-        rows.append({"county": esc(c), "land": f'{f["properties"]["land_sq_mi"]:,.0f}',
-                     "munis": str(sum(1 for m in munis if m["properties"]["county"] == c)),
-                     "jobs": f'{now["jobs"]:,}', "c90": f'{(now["jobs"] - a["jobs"]) / a["jobs"]:+.1%}',
-                     "c19": f'{(now["jobs"] - b["jobs"]) / b["jobs"]:+.1%}', "pay": f'${now["avg_annual_pay"]:,}'})
-    return table(rows, [("county", "County"), ("land", "Land (sq mi)"), ("munis", "Municipalities"), ("jobs", f"Jobs, {last}"),
-                        ("c90", "Change since 1990"), ("c19", "Change since 2019"), ("pay", f"Average pay, {last}")],
-                 nums=("land", "munis", "jobs", "c90", "c19", "pay"))
+        p, now, b = P[c], get(c, last), get(c, 2019)
+        people.append({"county": esc(c), "land": f'{f["properties"]["land_sq_mi"]:,.0f}',
+                       "munis": str(sum(1 for x in munis if x["properties"]["county"] == c)),
+                       "p20": f'{p["pop_2020"]:,}', "c00": f'{(p["pop_2020"] - p["pop_2000"]) / p["pop_2000"]:+.1%}',
+                       "c10": f'{(p["pop_2020"] - p["pop_2010"]) / p["pop_2010"]:+.1%}',
+                       "dens": f'{p["pop_2020"] / f["properties"]["land_sq_mi"]:,.0f}'})
+        work.append({"county": esc(c), "inc": f'${p["median_hh_income"]:,}', "pov": f'{p["poverty_pct"]:.1f}%',
+                     "pcpi": f'${p["pcpi"]:,}', "ur": f'{p["unemp_rate_year"]:.1f}%', "url": f'{p["unemp_rate_latest"]:.1f}%',
+                     "jobs": f'{now["jobs"]:,}', "c19": f'{(now["jobs"] - b["jobs"]) / b["jobs"]:+.1%}', "pay": f'${now["avg_annual_pay"]:,}'})
+    t1 = table(people, [("county", "County"), ("land", "Land (sq mi)"), ("munis", "Municipalities"), ("p20", "People, 2020"),
+                        ("c00", "Change since 2000"), ("c10", "Change since 2010"), ("dens", "People per sq mi")],
+               nums=("land", "munis", "p20", "c00", "c10", "dens"))
+    y, lm = m["laus_latest"].split("-")
+    month = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][int(lm) - 1]
+    t2 = table(work, [("county", "County"), ("inc", f'Median household income, {m["saipe_year"]}'), ("pov", f'Poverty rate, {m["saipe_year"]}'),
+                      ("pcpi", f'Personal income per person, {m["bea_year"]}'), ("ur", f'Unemployment, {m["laus_year"]}'),
+                      ("url", f"Unemployment, {month} {y}"), ("jobs", f"Jobs, {last}"), ("c19", "Jobs since 2019"), ("pay", f"Average pay, {last}")],
+               nums=("inc", "pov", "pcpi", "ur", "url", "jobs", "c19", "pay"))
+    return "<h2>People and land</h2>" + t1 + "<h2>Income, work and jobs</h2>" + t2
 
 
 def inventory_table():

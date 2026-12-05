@@ -1,0 +1,133 @@
+{
+ "meta": {
+  "bea_year": 2024,
+  "saipe_year": 2024,
+  "laus_year": 2024,
+  "laus_latest": "2026-07",
+  "laus_missing": [
+   "2025-10"
+  ]
+ },
+ "counties": [
+  {
+   "cty": "42025",
+   "county": "Carbon",
+   "pop_2000": 58802,
+   "pop_2010": 65249,
+   "pop_2020": 64749,
+   "pcpi": 59095,
+   "poverty_pct": 11.3,
+   "median_hh_income": 66998,
+   "unemp_rate_year": 4.2,
+   "unemp_rate_latest": 4.1
+  },
+  {
+   "cty": "42037",
+   "county": "Columbia",
+   "pop_2000": 64151,
+   "pop_2010": 67295,
+   "pop_2020": 64727,
+   "pcpi": 54347,
+   "poverty_pct": 13.5,
+   "median_hh_income": 65026,
+   "unemp_rate_year": 4.4,
+   "unemp_rate_latest": 4.5
+  },
+  {
+   "cty": "42069",
+   "county": "Lackawanna",
+   "pop_2000": 213295,
+   "pop_2010": 214437,
+   "pop_2020": 215896,
+   "pcpi": 58756,
+   "poverty_pct": 14.9,
+   "median_hh_income": 67341,
+   "unemp_rate_year": 4.2,
+   "unemp_rate_latest": 4.3
+  },
+  {
+   "cty": "42079",
+   "county": "Luzerne",
+   "pop_2000": 319250,
+   "pop_2010": 320918,
+   "pop_2020": 325594,
+   "pcpi": 55115,
+   "poverty_pct": 13.4,
+   "median_hh_income": 66221,
+   "unemp_rate_year": 4.7,
+   "unemp_rate_latest": 5.0
+  },
+  {
+   "cty": "42089",
+   "county": "Monroe",
+   "pop_2000": 138687,
+   "pop_2010": 169842,
+   "pop_2020": 168327,
+   "pcpi": 56584,
+   "poverty_pct": 10.8,
+   "median_hh_income": 76974,
+   "unemp_rate_year": 4.4,
+   "unemp_rate_latest": 4.5
+  },
+  {
+   "cty": "42103",
+   "county": "Pike",
+   "pop_2000": 46302,
+   "pop_2010": 57369,
+   "pop_2020": 58535,
+   "pcpi": 61127,
+   "poverty_pct": 9.9,
+   "median_hh_income": 81717,
+   "unemp_rate_year": 4.5,
+   "unemp_rate_latest": 4.1
+  },
+  {
+   "cty": "42107",
+   "county": "Schuylkill",
+   "pop_2000": 150336,
+   "pop_2010": 148289,
+   "pop_2020": 143049,
+   "pcpi": 53043,
+   "poverty_pct": 12.5,
+   "median_hh_income": 68552,
+   "unemp_rate_year": 4.3,
+   "unemp_rate_latest": 4.7
+  },
+  {
+   "cty": "42115",
+   "county": "Susquehanna",
+   "pop_2000": 42238,
+   "pop_2010": 43356,
+   "pop_2020": 38434,
+   "pcpi": 62648,
+   "poverty_pct": 12.1,
+   "median_hh_income": 69771,
+   "unemp_rate_year": 3.9,
+   "unemp_rate_latest": 3.7
+  },
+  {
+   "cty": "42127",
+   "county": "Wayne",
+   "pop_2000": 47722,
+   "pop_2010": 52822,
+   "pop_2020": 51155,
+   "pcpi": 59395,
+   "poverty_pct": 13.0,
+   "median_hh_income": 67672,
+   "unemp_rate_year": 4.3,
+   "unemp_rate_latest": 3.3
+  },
+  {
+   "cty": "42131",
+   "county": "Wyoming",
+   "pop_2000": 28080,
+   "pop_2010": 28276,
+   "pop_2020": 26069,
+   "pcpi": 59010,
+   "poverty_pct": 9.7,
+   "median_hh_income": 74590,
+   "unemp_rate_year": 4.2,
+   "unemp_rate_latest": 4.1
+  }
+ ]
+}

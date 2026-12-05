@@ -13,8 +13,12 @@ To rebuild everything from the raw files:
 
 ```
 pip install geopandas pyogrio markdown
+python3 pipeline/raw_manifest.py
 python3 pipeline/base_map.py raw
 python3 pipeline/qcew_county.py raw
+python3 pipeline/county_profile.py raw
+python3 pipeline/real_pay.py raw
+python3 pipeline/trust_status.py
 python3 site/build.py
 ```
 
@@ -22,5 +26,5 @@ python3 site/build.py
 
 1. The text and the processed data are under the Creative Commons Attribution 4.0 International license (see `LICENSE-CONTENT.md`).
 2. The code is under the MIT License (see `LICENSE`).
-3. The original data keeps its publisher's terms, named on each card. The two sources here so far, the Census Bureau and the Bureau of Labor Statistics, publish works of the U.S. government.
+3. The original data keeps its publisher's terms, named on each card. The sources here so far, the Census Bureau, the Bureau of Labor Statistics and the Bureau of Economic Analysis, publish works of the U.S. government.
 4. The vendored libraries in `site/static/vendor` (D3 and Observable Plot) keep their own ISC licenses, included beside them.
