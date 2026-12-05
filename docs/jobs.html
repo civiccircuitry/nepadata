@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jobs and pay | NEPA Data</title>
+<meta name="description" content="Open data, maps and plain readings for the ten counties of Northeastern Pennsylvania.">
+<link rel="stylesheet" href="static/css/site.css"></head>
+<body><header class="site"><div class="inner"><a class="brand" href="index.html">NEPA Data</a><nav><a href="counties.html" class="">The ten counties</a><a href="jobs.html" class="on">Jobs and pay</a><a href="datasets.html" class="">Datasets</a><a href="trust.html" class="">Can the data be trusted?</a><a href="about.html" class="">About and license</a></nav></div></header>
+<main><h1>Jobs and pay, 1990 to 2025</h1>
+<div class="chart" data-chart="jobs"></div>
+<h2>Reading it</h2>
+<ol>
+<li><strong>These are jobs, not people.</strong> The count is jobs covered by unemployment insurance, at the place of work. Self employment and some other kinds of work fall outside it.</li>
+<li><strong>Pay is in current dollars.</strong> It is not adjusted for prices, so a rise in pay is not a rise in buying power. A price adjusted series, using the Northeast price index, comes with the next release of this page.</li>
+<li><strong>2025 is the latest full year</strong> the holding carries.</li>
+</ol>
+<h2>The data card</h2>
+<dl class="card"><dt>Publisher</dt><dd>U.S. Bureau of Labor Statistics, Quarterly Census of Employment and Wages (QCEW)</dd><dt>What</dt><dd>County totals, all ownerships, all industries: establishments, jobs, total wages, average annual and weekly pay</dd><dt>Years</dt><dd>1990 to 2025, annual averages</dd><dt>Geography</dt><dd>the ten counties</dd><dt>Taken</dt><dd>the three files held since September 2026 (1990 to 2014, 2015 to 2024, 2025), each fingerprinted in raw/raw_manifest.csv</dd><dt>Processing</dt><dd>joined into one series by pipeline/qcew_county.py; a value the BLS did not disclose is kept as missing, never filled</dd><dt>Known limits</dt><dd>undisclosed values are missing, not zero; about a fifth of rows are undisclosed at sector level (not on this page); pay is in current dollars</dd><dt>License</dt><dd>a work of the U.S. government, free to reuse; credit the Bureau of Labor Statistics</dd><dt>Trust note</dt><dd>not yet checked</dd><dt>Download</dt><dd><a href="data/qcew_county.csv">qcew_county.csv</a></dd></dl></main>
+<footer class="site"><div class="inner">NEPA Data: open data for Northeastern Pennsylvania. Text and processed data under CC BY 4.0; code under the MIT License. Every figure names its source. <a href="https://github.com/civiccircuitry/nepadata">Source and history</a>.</div></footer>
+<script src="static/vendor/d3.min.js"></script><script src="static/vendor/plot.umd.min.js"></script><script src="static/js/charts.js"></script>
+</body></html>
