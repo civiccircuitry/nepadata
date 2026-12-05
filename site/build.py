@@ -169,4 +169,5 @@ for slug, _ in NAV:
     open(os.path.join(OUT, slug + ".html"), "w", encoding="utf-8").write(page)
 open(os.path.join(OUT, ".nojekyll"), "w").write("")
 open(os.path.join(OUT, "CNAME"), "w").write("nepadata.com\n")
+open(os.path.join(OUT, "robots.txt"), "w").write("User-agent: *\nAllow: /\n")
 print("built", len(NAV), "pages into docs/")
