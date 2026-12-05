@@ -1,0 +1,60 @@
+// Charts for NEPA Data: each element with data-chart="..." is drawn from the files in data/.
+const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+
+async function drawMap(el) {
+  const [counties, munis] = await Promise.all([d3.json("data/counties.json"), d3.json("data/municipalities.json")]);
+  const width = Math.min(el.clientWidth || 900, 900);
+  el.append(Plot.plot({
+    width, height: Math.round(width * 0.62),
+    projection: {type: "mercator", domain: counties},
+    marks: [
+      Plot.geo(munis, {fill: css("--alt"), stroke: css("--faint"), strokeWidth: 0.6}),
+      Plot.geo(counties, {stroke: css("--fg"), strokeWidth: 1.4}),
+      Plot.tip(munis.features, Plot.pointer(Plot.geoCentroid({title: (d) => `${d.properties.name}\n${d.properties.county} County\n${d.properties.land_sq_mi} square miles of land`}))),
+      Plot.text(counties.features, Plot.geoCentroid({text: (d) => d.properties.county, fontWeight: "bold", fontSize: 12,
+        fill: css("--fg"), stroke: css("--bg"), strokeWidth: 4}))
+    ]
+  }));
+  const n = document.createElement("p");
+  n.className = "note";
+  n.textContent = `The region's ${munis.features.length} municipalities, from the Census Bureau's 2020 boundaries. Point at a place for its name.`;
+  el.append(n);
+}
+
+async function drawJobs(el) {
+  const q = await d3.json("data/qcew_county.json");
+  const names = Array.from(new Set(q.map((d) => d.county))).sort();
+  const region = d3.rollups(q, (v) => ({jobs: d3.sum(v, (d) => d.jobs), wages: d3.sum(v, (d) => d.total_wages)}), (d) => d.year)
+    .map(([year, v]) => ({year, jobs: v.jobs, avg_annual_pay: Math.round(v.wages / v.jobs)})).sort((a, b) => a.year - b.year);
+  const ctl = document.createElement("div");
+  ctl.className = "controls";
+  ctl.innerHTML = `<label>Show <select>${["All ten, as a region", ...names].map((n) => `<option>${n}</option>`).join("")}</select></label>`;
+  const two = document.createElement("div");
+  const byCounty = document.createElement("div");
+  el.append(ctl, two, byCounty);
+  const width = () => Math.min(el.clientWidth || 900, 900);
+  const render = () => {
+    const pick = ctl.querySelector("select").value;
+    const s = pick.startsWith("All") ? region : q.filter((d) => d.county === pick);
+    two.replaceChildren(
+      Plot.plot({title: `Jobs, annual average: ${pick}`, width: width(), height: 260, y: {grid: true, zero: true, tickFormat: "s", label: null},
+        x: {tickFormat: "d", label: null}, marks: [Plot.lineY(s, {x: "year", y: "jobs", stroke: css("--accent"), strokeWidth: 2, tip: true}), Plot.ruleY([0])]}),
+      Plot.plot({title: `Average annual pay, current dollars: ${pick}`, width: width(), height: 260, y: {grid: true, zero: true, tickFormat: "$s", label: null},
+        x: {tickFormat: "d", label: null}, marks: [Plot.lineY(s, {x: "year", y: "avg_annual_pay", stroke: css("--accent"), strokeWidth: 2, tip: true}), Plot.ruleY([0])]})
+    );
+  };
+  ctl.querySelector("select").addEventListener("change", render);
+  render();
+  byCounty.append(Plot.plot({title: "Jobs by county, 1990 to 2025", width: width(), height: 360, color: {legend: true},
+    y: {grid: true, tickFormat: "s", label: null}, x: {tickFormat: "d", label: null},
+    marks: [Plot.lineY(q, {x: "year", y: "jobs", stroke: "county", tip: true})]}));
+  const dl = document.createElement("p");
+  dl.innerHTML = `<a href="data/qcew_county.csv">Download the series (CSV)</a>`;
+  el.append(dl);
+}
+
+const DRAW = {map: drawMap, jobs: drawJobs};
+for (const el of document.querySelectorAll("[data-chart]")) {
+  const f = DRAW[el.dataset.chart];
+  if (f) f(el).catch((e) => { el.textContent = "This chart could not load: " + e.message; });
+}

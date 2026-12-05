@@ -1,0 +1,26 @@
+id,dataset,publisher,status,checked,note
+D01,County economy: income and output,Bureau of Economic Analysis (BEA),Not yet checked,,The check begins with this source's data card.
+D02,Poverty and household income,Census Bureau SAIPE,Not yet checked,,The check begins with this source's data card.
+D03,Labor force and unemployment,Bureau of Labor Statistics LAUS,Not yet checked,,The check begins with this source's data card.
+D04,Jobs and wages by industry,Bureau of Labor Statistics QCEW,Not yet checked,,The check begins with this source's data card.
+D05,Where people work and live (LODES),Census Bureau LEHD,Not yet checked,,The check begins with this source's data card.
+D06,"Prices (CPI-U, national and Northeast)",Bureau of Labor Statistics,Not yet checked,,The check begins with this source's data card.
+D07,Population and housing (Decennial),Census Bureau,Not yet checked,,The check begins with this source's data card.
+D08,"American Community Survey, county and tract",Census Bureau ACS 5 year,Not yet checked,,The check begins with this source's data card.
+D09,Social Vulnerability Index,CDC/ATSDR,Not yet checked,,The check begins with this source's data card.
+D10,Health estimates (PLACES),CDC,Not yet checked,,The check begins with this source's data card.
+D11,County Health Rankings,University of Wisconsin Population Health Institute,Not yet checked,,The check begins with this source's data card.
+D12,Premature death divergence (R14 tables),"derived from CHR, ACS and others",Not yet checked,,The check begins with this source's data card.
+D13,Environmental justice scores (PennEnviroScreen),PA Department of Environmental Protection,Not yet checked,,The check begins with this source's data card.
+D14,Oil and gas wells,PA Department of Environmental Protection,Not yet checked,,The check begins with this source's data card.
+D15,Abandoned mine land and drainage,"compilation, 2026 snapshot",Not yet checked,,The check begins with this source's data card.
+D16,Migration (IRS),Internal Revenue Service SOI,Not yet checked,,The check begins with this source's data card.
+D17,Rural and urban classification,USDA ERS RUCC,Not yet checked,,The check begins with this source's data card.
+D18,Municipal voting series,"county returns, compiled",Not yet checked,,The check begins with this source's data card.
+D19,Presidential returns (MIT Election Lab),MIT Election Data and Science Lab,Not yet checked,,The check begins with this source's data card.
+D20,"The 2026 election, municipal series","county returns, compiled",Not yet checked,,The check begins with this source's data card.
+D21,Council districts and zones (Luzerne),"this project, from TIGER and the commission's plans",Not yet checked,,The check begins with this source's data card.
+D22,Geography crosswalks,"this project, from Census relationship files",Not yet checked,,The check begins with this source's data card.
+D23,Boundaries for the base map,Census Bureau TIGER,Not yet checked,,The check begins with this source's data card.
+D24,Data centers in the region,"this project, from public records",Not yet checked,,The check begins with this source's data card.
+D25,News archive (Inoreader),compiled from 65 sources,Not yet checked,,The check begins with this source's data card.
