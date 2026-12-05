@@ -22,10 +22,14 @@ async function drawMap(el) {
 }
 
 async function drawJobs(el) {
-  const q = await d3.json("data/qcew_county.json");
+  const real = await d3.json("data/qcew_real.json");
+  const q = real.rows;
+  const base = real.base_year;
   const names = Array.from(new Set(q.map((d) => d.county))).sort();
-  const region = d3.rollups(q, (v) => ({jobs: d3.sum(v, (d) => d.jobs), wages: d3.sum(v, (d) => d.total_wages)}), (d) => d.year)
-    .map(([year, v]) => ({year, jobs: v.jobs, avg_annual_pay: Math.round(v.wages / v.jobs)})).sort((a, b) => a.year - b.year);
+  const region = d3.rollups(q, (v) => ({jobs: d3.sum(v, (d) => d.jobs), wages: d3.sum(v, (d) => d.total_wages),
+      real: v.every((d) => d.real_avg_annual_pay != null) ? d3.sum(v, (d) => d.real_avg_annual_pay * d.jobs) : null}), (d) => d.year)
+    .map(([year, v]) => ({year, jobs: v.jobs, avg_annual_pay: Math.round(v.wages / v.jobs),
+      real_avg_annual_pay: v.real == null ? null : Math.round(v.real / v.jobs)})).sort((a, b) => a.year - b.year);
   const ctl = document.createElement("div");
   ctl.className = "controls";
   ctl.innerHTML = `<label>Show <select>${["All ten, as a region", ...names].map((n) => `<option>${n}</option>`).join("")}</select></label>`;
@@ -39,8 +43,11 @@ async function drawJobs(el) {
     two.replaceChildren(
       Plot.plot({title: `Jobs, annual average: ${pick}`, width: width(), height: 260, y: {grid: true, zero: true, tickFormat: "s", label: null},
         x: {tickFormat: "d", label: null}, marks: [Plot.lineY(s, {x: "year", y: "jobs", stroke: css("--accent"), strokeWidth: 2, tip: true}), Plot.ruleY([0])]}),
-      Plot.plot({title: `Average annual pay, current dollars: ${pick}`, width: width(), height: 260, y: {grid: true, zero: true, tickFormat: "$s", label: null},
-        x: {tickFormat: "d", label: null}, marks: [Plot.lineY(s, {x: "year", y: "avg_annual_pay", stroke: css("--accent"), strokeWidth: 2, tip: true}), Plot.ruleY([0])]})
+      Plot.plot({title: `Average annual pay: ${pick}`, subtitle: `Solid: in ${base} dollars, adjusted for Northeast prices. Dashed: in the dollars of each year.`,
+        width: width(), height: 280, y: {grid: true, zero: true, tickFormat: "$s", label: null}, x: {tickFormat: "d", label: null},
+        marks: [Plot.lineY(s, {x: "year", y: "avg_annual_pay", stroke: css("--muted"), strokeDasharray: "4,3", tip: true}),
+                Plot.lineY(s.filter((d) => d.real_avg_annual_pay != null), {x: "year", y: "real_avg_annual_pay", stroke: css("--accent"), strokeWidth: 2, tip: true}),
+                Plot.ruleY([0])]})
     );
   };
   ctl.querySelector("select").addEventListener("change", render);

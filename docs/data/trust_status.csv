@@ -1,10 +1,10 @@
 id,dataset,publisher,status,checked,note
 D01,County economy: income and output,Bureau of Economic Analysis (BEA),Not yet checked,,The check begins with this source's data card.
 D02,Poverty and household income,Census Bureau SAIPE,Not yet checked,,The check begins with this source's data card.
-D03,Labor force and unemployment,Bureau of Labor Statistics LAUS,Not yet checked,,The check begins with this source's data card.
+D03,Labor force and unemployment,Bureau of Labor Statistics LAUS,Watch,2026-12-05,The held monthly file has no October 2025. BLS says it could not collect some October 2025 survey data during the funding lapse and marks missing October 2025 values with a footnote (bls.gov/bls/bls-handling-of-missing-data.htm). Whether LAUS will publish or fill October 2025 for counties is to be confirmed.
 D04,Jobs and wages by industry,Bureau of Labor Statistics QCEW,Not yet checked,,The check begins with this source's data card.
 D05,Where people work and live (LODES),Census Bureau LEHD,Not yet checked,,The check begins with this source's data card.
-D06,"Prices (CPI-U, national and Northeast)",Bureau of Labor Statistics,Not yet checked,,The check begins with this source's data card.
+D06,"Prices (CPI-U, national and Northeast)",Bureau of Labor Statistics,Changed,2026-12-05,"BLS did not collect CPI data from 1 October to 12 November 2025 because of the funding lapse, which affected the October and November 2025 indexes and later the April 2026 rent indexes (bls.gov/cpi/additional-resources/2025-federal-government-shutdown-impact-cpi.htm). The held 2025 Northeast annual average covers eleven months, so 2025 pay is not price adjusted here."
 D07,Population and housing (Decennial),Census Bureau,Not yet checked,,The check begins with this source's data card.
 D08,"American Community Survey, county and tract",Census Bureau ACS 5 year,Not yet checked,,The check begins with this source's data card.
 D09,Social Vulnerability Index,CDC/ATSDR,Not yet checked,,The check begins with this source's data card.
