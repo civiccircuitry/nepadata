@@ -31,3 +31,5 @@ footer.site { border-top: 1px solid var(--faint); padding: 18px 16px; color: var
 @media (max-width: 640px) { body { font-size: 16px; } h1 { font-size: 28px; } dl.card { grid-template-columns: 1fr; } }
 .chart figure h2 { font-size: 19px; margin: 18px 0 2px; }
 .chart figure h3 { font-size: 15px; font-weight: normal; color: var(--muted); margin: 0 0 6px; }
+.nowrap { white-space: nowrap; }
+.chip { display: inline-block; font-size: 13px; line-height: 1.4; padding: 1px 7px; border-radius: 10px; background: var(--alt); }

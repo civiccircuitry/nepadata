@@ -14,7 +14,7 @@ import markdown
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE, OUT = os.path.join(ROOT, "site"), os.path.join(ROOT, "docs")
-NAV = [("index", "Home"), ("counties", "The ten counties"), ("jobs", "Jobs and pay"), ("datasets", "Datasets"),
+NAV = [("index", "Home"), ("counties", "The ten counties"), ("jobs", "Jobs and pay"), ("datacenters", "Data centers"), ("datasets", "Datasets"),
        ("trust", "Can the data be trusted?"), ("about", "About and license")]
 FOOT = ("NEPA Data: open data for Northeastern Pennsylvania. Text and processed data under CC BY 4.0; code under the "
         "MIT License. Every figure names its source. <a href=\"https://github.com/civiccircuitry/nepadata\">Source and history</a>.")
@@ -74,6 +74,44 @@ def trust_table():
     return table(rows, [("dataset", "Dataset"), ("publisher", "Publisher"), ("status", "Status"), ("checked", "Last checked"), ("note", "What is known")])
 
 
+def links(urls):
+    out = []
+    for u in urls.split():
+        host = re.sub(r"^https://(www\.)?", "", u).split("/")[0]
+        out.append(f'<a href="{esc(u)}">{esc(host)}</a>')
+    return ", ".join(out)
+
+
+def dc_data():
+    return json.load(open(os.path.join(ROOT, "data", "data_centers.json")))
+
+
+def dc_summary():
+    rows = [{"place": f'{esc(r["municipality"])}, {esc(r["county"])}', "project": f'<a href="#{r["id"]}">{esc(r["project"])}</a>',
+             "status": f'<span class="chip">{esc(r["status"])}</span>', "date": f'<span class="nowrap">{esc(r["latest_date"])}</span>'}
+            for r in sorted(dc_data()["sites"], key=lambda r: r["latest_date"], reverse=True)]
+    return table(rows, [("place", "Where"), ("project", "Site or proposal"), ("status", "Status"), ("date", "Latest action")])
+
+
+def dc_list():
+    out = []
+    for r in dc_data()["sites"]:
+        fields = [("Developer", r["developer"]), ("Scale", r["scale"]), ("Power", r["power"]), ("Status", r["status"]),
+                  ("Latest action", r["latest_date"] + ": " + r["latest_action"]), ("How it was checked", r["checked"]),
+                  ("Register rows", r["claims"])]
+        dl = "".join(f"<dt>{esc(k)}</dt><dd>{esc(v)}</dd>" for k, v in fields if v)
+        dl += f"<dt>Sources</dt><dd>{links(r['sources'])}</dd>"
+        out.append(f'<h3 id="{r["id"]}">{esc(r["municipality"])}, {esc(r["county"])} County: {esc(r["project"])}</h3>'
+                   f'<dl class="card">{dl}</dl>')
+    return "".join(out)
+
+
+def dc_timeline():
+    rows = [{"date": f'<span class="nowrap">{esc(r["date"])}</span>', "level": esc(r["level"]), "event": esc(r["event"]), "src": links(r["sources"])}
+            for r in dc_data()["policy"]]
+    return table(rows, [("date", "Date"), ("level", "Level"), ("event", "What happened"), ("src", "Source")])
+
+
 def card(name):
     items = []
     for line in open(os.path.join(ROOT, "cards", name + ".md"), encoding="utf-8"):
@@ -87,7 +125,9 @@ def card(name):
 
 
 SHORT = {"map": lambda: '<div class="chart" data-chart="map"></div>', "jobs_charts": lambda: '<div class="chart" data-chart="jobs"></div>',
-         "county_table": county_table, "inventory_table": inventory_table, "trust_table": trust_table}
+         "county_table": county_table, "inventory_table": inventory_table, "trust_table": trust_table,
+         "dc_map": lambda: '<div class="chart" data-chart="dcmap"></div>', "dc_summary": dc_summary, "dc_list": dc_list,
+         "dc_timeline": dc_timeline}
 
 
 def render(text):
