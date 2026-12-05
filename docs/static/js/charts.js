@@ -60,7 +60,32 @@ async function drawJobs(el) {
   el.append(dl);
 }
 
-const DRAW = {map: drawMap, jobs: drawJobs};
+async function drawDataCenters(el) {
+  const [counties, munis, dc] = await Promise.all([d3.json("data/counties.json"), d3.json("data/municipalities.json"),
+    d3.json("data/data_centers.json")]);
+  const by = d3.group(dc.sites, (d) => d.geoid);
+  const hit = {type: "FeatureCollection", features: munis.features.filter((f) => by.has(f.properties.geoid))};
+  const width = Math.min(el.clientWidth || 900, 900);
+  el.append(Plot.plot({
+    width, height: Math.round(width * 0.62),
+    projection: {type: "mercator", domain: counties},
+    marks: [
+      Plot.geo(munis, {fill: css("--alt"), stroke: css("--faint"), strokeWidth: 0.6}),
+      Plot.geo(hit, {fill: css("--accent"), fillOpacity: 0.75, stroke: css("--fg"), strokeWidth: 0.8}),
+      Plot.geo(counties, {stroke: css("--fg"), strokeWidth: 1.4}),
+      Plot.tip(hit.features, Plot.pointer(Plot.geoCentroid({title: (d) => `${d.properties.name}, ${d.properties.county} County\n` +
+        by.get(d.properties.geoid).map((s) => `${s.project}: ${s.status}`).join("\n")}))),
+      Plot.text(counties.features, Plot.geoCentroid({text: (d) => d.properties.county, fontWeight: "bold", fontSize: 12,
+        fill: css("--fg"), stroke: css("--bg"), strokeWidth: 4}))
+    ]
+  }));
+  const n = document.createElement("p");
+  n.className = "note";
+  n.textContent = `Shaded: the ${hit.features.length} municipalities with an entry below. Point at one for its entries. A municipality left blank may still have a proposal this tracker has not recorded.`;
+  el.append(n);
+}
+
+const DRAW = {map: drawMap, jobs: drawJobs, dcmap: drawDataCenters};
 for (const el of document.querySelectorAll("[data-chart]")) {
   const f = DRAW[el.dataset.chart];
   if (f) f(el).catch((e) => { el.textContent = "This chart could not load: " + e.message; });
